@@ -1,0 +1,8 @@
+**/*.log
+*.bak*
+*.tmp
+*.7z
+*.rar
+__pycache__/
+.DS_Store
+Thumbs.db

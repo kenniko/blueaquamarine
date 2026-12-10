@@ -1,0 +1,32 @@
+:root {
+  --rosewater: #c9e6ff;
+  --flamingo: #95cdf7;
+  --pink: #95cdf7;
+  --mauve: #004b6f;
+  --red: #95cdf7;
+  --maroon: #c9e6ff;
+  --peach: #95cdf7;
+  --peachedit: #004b6f;
+  --peachedit2: #95cdf7;
+  --yellow: #c9e6ff;
+  --green: #95cdf7;
+  --teal: #004b6f;
+  --sky: #95cdf7;
+  --sapphire: #c9e6ff;
+  --blue: #95cdf7;
+  --lavender: #e0e3e8;
+  --text: #e0e3e8;
+  --subtext1: #c1c7ce;
+  --subtext0: #8b9198;
+  --overlay2: #8b9198;
+  --overlay1: #41474d;
+  --overlay0: #313539;
+  --surface2: #262a2e;
+  --surface1: #1c2024;
+  --base: #101417;
+  --winbutton: #e0e3e8;
+  --icon: #95cdf7;
+  --basetransparent: rgba(16, 20, 23, 0.88);
+  --mantle: rgba(24, 28, 32, 0.96);
+  --crust: rgba(11, 15, 18, 0.98);
+}

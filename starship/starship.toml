@@ -1,0 +1,98 @@
+# Starship Prompt - Blue Aqua Marine Palette
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "Blue Aqua Marine"
+
+format = """
+[](accent)\
+$os\
+$username\
+[](bg:surface fg:accent)\
+$directory\
+[](fg:surface bg:accent_soft)\
+$git_branch\
+$git_status\
+[](fg:accent_soft bg:surface_alt)\
+$nodejs\
+$python\
+$rust\
+$golang\
+[](fg:surface_alt)\
+$fill\
+$cmd_duration\
+$line_break\
+$character"""
+
+[palettes.Blue Aqua Marine]
+base = "#0f172a"
+surface = "#162033"
+surface_alt = "#1e293b"
+accent = "#2563eb"
+accent_bright = "#60a5fa"
+accent_soft = "#1e3a8a"
+text = "#f1f5f9"
+subtext = "#cbd5e1"
+teal = "#7dd3fc"
+
+[os]
+disabled = false
+style = "bg:accent fg:text bold"
+format = "[ $symbol ]($style)"
+
+[os.symbols]
+Windows = ""
+
+[username]
+show_always = false
+style_user = "bg:accent fg:text bold"
+format = "[$user ]($style)"
+
+[directory]
+style = "bg:surface fg:text bold"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+symbol = ""
+style = "bg:accent_soft fg:text"
+format = "[ $symbol $branch ]($style)"
+
+[git_status]
+style = "bg:accent_soft fg:accent_bright"
+format = "[$all_status$ahead_behind ]($style)"
+
+[nodejs]
+symbol = ""
+style = "bg:surface_alt fg:teal"
+format = "[ $symbol ($version) ]($style)"
+
+[python]
+symbol = ""
+style = "bg:surface_alt fg:teal"
+format = "[ $symbol ($version) ]($style)"
+
+[rust]
+symbol = ""
+style = "bg:surface_alt fg:accent_bright"
+format = "[ $symbol ($version) ]($style)"
+
+[golang]
+symbol = ""
+style = "bg:surface_alt fg:teal"
+format = "[ $symbol ($version) ]($style)"
+
+[fill]
+symbol = " "
+
+[cmd_duration]
+min_time = 1000
+style = "fg:subtext"
+format = "[󱦟 $duration]($style)"
+
+[character]
+success_symbol = "[❯](bold #60a5fa)"
+error_symbol = "[❯](bold #2563eb)"
+vimcmd_symbol = "[❮](bold #7dd3fc)"
+

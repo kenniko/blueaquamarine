@@ -1,0 +1,1 @@
+archlinux.png|@@USERPROFILE@@\Pictures\Wallpapers\archlinux.png|desktop

@@ -783,3 +783,46 @@
 
 
 
+
+/* ===== CAELESTIA STYLE ===== */
+.yasb-bar {
+    background-color: transparent;
+    padding: 0;
+}
+.container-left,
+.container-center,
+.container-right {
+    background-color: rgba(16, 20, 23, 0.72);
+    border: 1px solid rgba(149, 205, 247, 0.18);
+    border-radius: 18px;
+    padding: 0 6px;
+    margin: 2px 0;
+}
+/* widget di dalam pill tidak perlu kotak sendiri */
+.home-widget,
+.komorebi-workspaces,
+.active-window-widget,
+.volume-widget,
+.media-widget,
+.notifications-widget,
+.cpu-widget,
+.memory-widget,
+.wallpapers-widget,
+.power-menu-widget,
+.cava-widget {
+    background-color: transparent;
+    border-radius: 12px;
+}
+.home-widget:hover,
+.volume-widget:hover,
+.media-widget:hover,
+.cpu-widget:hover,
+.memory-widget:hover,
+.notifications-widget:hover,
+.wallpapers-widget:hover,
+.power-menu-widget:hover {
+    background-color: rgba(149, 205, 247, 0.14);
+}
+.clock-widget {
+    border-radius: 14px;
+}

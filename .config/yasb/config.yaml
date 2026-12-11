@@ -45,7 +45,6 @@ bars:
         ]
       right:
         [
-          "cava",
           "media",
           "cpu",
           "memory",

@@ -24,7 +24,7 @@ bars:
       windows_app_bar: true
       hide_on_fullscreen: true
     dimensions:
-      width: "auto"
+      width: "85%"
       height: 40
     padding:
       top: 8

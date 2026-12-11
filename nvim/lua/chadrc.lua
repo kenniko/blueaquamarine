@@ -1,86 +1,65 @@
--- This file needs to have same structure as nvconfig.lua
--- https://github.com/NvChad/ui/blob/v3.0/lua/nvconfig.lua
--- Please read that file to know all available options :(
-
 ---@type ChadrcConfig
 local M = {}
 
 M.base46 = {
-  theme = "gatekeeper",
+  theme = "everblush",
   transparency = true,
 
-  changed_themes = {
-    gatekeeper = {
-      base_30 = {
-        white = "#d4d4d4",
-        red = "#f44747",
-        baby_pink = "#d16969",
-        pink = "#c586c0",
-        green = "#6a9955",
-        vibrant_green = "#4ec9b0",
-        nord_blue = "#569cd6",
-        blue = "#95cdf7",
-        yellow = "#dcdcaa",
-        sun = "#d7ba7d",
-        purple = "#c586c0",
-        dark_purple = "#9b6bbd",
-        teal = "#4ec9b0",
-        cyan = "#9cdcfe",
-        folder_bg = "#95cdf7",
-      },
-    },
-  },
-
   hl_override = {
-    Normal = { fg = "#d4d4d4", bg = "NONE" },
-    NormalNC = { fg = "#b0b0b0", bg = "NONE" },
-    NormalFloat = { fg = "#d4d4d4", bg = "NONE" },
-    SignColumn = { bg = "NONE" },
-    EndOfBuffer = { bg = "NONE" },
-    MsgArea = { fg = "#d4d4d4", bg = "NONE" },
-    FloatBorder = { fg = "#95cdf7", bg = "NONE" },
-    WinSeparator = { fg = "#2c4966", bg = "NONE" },
-
-    -- Editor & kursor
-    LineNr = { fg = "#5a728a", bg = "NONE" },
+    -- Aksen biru untuk UI
+    FloatBorder = { fg = "#67b0e8" },
+    WinSeparator = { fg = "#2c4966" },
+    LineNr = { fg = "#5a728a" },
     CursorLine = { bg = "#142232" },
-    CursorLineNr = { fg = "#95cdf7", bold = true, bg = "NONE" },
+    CursorLineNr = { fg = "#67b0e8", bold = true },
     Visual = { bg = "#1c334a" },
+    NvimTreeFolderIcon = { fg = "#67b0e8" },
+    NvimTreeOpenedFolderName = { fg = "#8ccdf5", bold = true },
+    TelescopeBorder = { fg = "#67b0e8" },
 
-    -- Sintaksis kode (VS Code Dark+)
-    Comment = { fg = "#6a9955", italic = true },
-    ["@comment"] = { fg = "#6a9955", italic = true },
-    Keyword = { fg = "#569cd6" },
-    ["@keyword"] = { fg = "#569cd6" },
-    ["@keyword.function"] = { fg = "#569cd6" },
-    ["@keyword.return"] = { fg = "#c586c0" },
-    Conditional = { fg = "#c586c0" },
-    Repeat = { fg = "#c586c0" },
-    Function = { fg = "#dcdcaa" },
-    ["@function"] = { fg = "#dcdcaa" },
-    ["@function.call"] = { fg = "#dcdcaa" },
-    String = { fg = "#ce9178" },
-    ["@string"] = { fg = "#ce9178" },
-    Identifier = { fg = "#9cdcfe" },
-    ["@variable"] = { fg = "#9cdcfe" },
-    ["@property"] = { fg = "#9cdcfe" },
-    Type = { fg = "#4ec9b0" },
-    ["@type"] = { fg = "#4ec9b0" },
-    Number = { fg = "#b5cea8" },
-    ["@number"] = { fg = "#b5cea8" },
-    Boolean = { fg = "#569cd6" },
-    ["@boolean"] = { fg = "#569cd6" },
-    Operator = { fg = "#d4d4d4" },
-    Delimiter = { fg = "#8fa8b8" },
+    -- Warna kode ala Tokyo Night
+    Comment = { fg = "#565f89", italic = true },
+    ["@comment"] = { fg = "#565f89", italic = true },
 
-    -- Sidebar NvimTree & Telescope
-    NvimTreeNormal = { fg = "#d4e2ee", bg = "NONE" },
-    NvimTreeNormalNC = { fg = "#d4e2ee", bg = "NONE" },
-    NvimTreeFolderIcon = { fg = "#95cdf7" },
-    NvimTreeFolderName = { fg = "#d4e2ee" },
-    NvimTreeOpenedFolderName = { fg = "#c9e6ff", bold = true },
-    TelescopeNormal = { fg = "#d4d4d4", bg = "NONE" },
-    TelescopeBorder = { fg = "#95cdf7", bg = "NONE" },
+    Keyword = { fg = "#bb9af7" },
+    ["@keyword"] = { fg = "#bb9af7" },
+    ["@keyword.function"] = { fg = "#bb9af7" },
+    ["@keyword.return"] = { fg = "#bb9af7" },
+    ["@keyword.modifier"] = { fg = "#bb9af7" },
+    Conditional = { fg = "#bb9af7" },
+    Repeat = { fg = "#bb9af7" },
+
+    Function = { fg = "#7aa2f7" },
+    ["@function"] = { fg = "#7aa2f7" },
+    ["@function.call"] = { fg = "#7aa2f7" },
+    ["@function.method"] = { fg = "#7aa2f7" },
+    ["@function.method.call"] = { fg = "#7aa2f7" },
+
+    String = { fg = "#9ece6a" },
+    ["@string"] = { fg = "#9ece6a" },
+
+    Number = { fg = "#ff9e64" },
+    ["@number"] = { fg = "#ff9e64" },
+    Boolean = { fg = "#ff9e64" },
+    ["@boolean"] = { fg = "#ff9e64" },
+    Constant = { fg = "#ff9e64" },
+    ["@constant"] = { fg = "#ff9e64" },
+
+    Type = { fg = "#2ac3de" },
+    ["@type"] = { fg = "#2ac3de" },
+    ["@type.builtin"] = { fg = "#2ac3de" },
+
+    Identifier = { fg = "#c0caf5" },
+    ["@variable"] = { fg = "#c0caf5" },
+    ["@variable.parameter"] = { fg = "#e0af68" },
+    ["@property"] = { fg = "#73daca" },
+    ["@variable.member"] = { fg = "#73daca" },
+
+    Operator = { fg = "#89ddff" },
+    ["@operator"] = { fg = "#89ddff" },
+    Delimiter = { fg = "#a9b1d6" },
+    ["@punctuation.bracket"] = { fg = "#a9b1d6" },
+    ["@punctuation.delimiter"] = { fg = "#a9b1d6" },
   },
 }
 

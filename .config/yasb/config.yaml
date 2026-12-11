@@ -14,7 +14,7 @@ bars:
       position: "top"
       align: "left"
     blur_effect:
-      enabled: true
+      enabled: false
       dark_mode: true
       round_corners: true
       round_corners_type: "normal"
@@ -241,7 +241,7 @@ widgets:
     type: "yasb.wallpapers.WallpapersWidget"
     options:
       label: "<span>\udb83\ude09</span>"
-      image_path: "~\\Pictures\\Wallpapers"
+      image_path: "C:\\Users\\Asphy\\Pictures\\Wallpapers"
       change_automatically: false
       update_interval: 60
       gallery:

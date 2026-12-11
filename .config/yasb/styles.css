@@ -55,7 +55,7 @@
 .yasb-bar {
     padding: 0 6px;
     margin: 0;
-    background-color: var(--basetransparent);
+    background-color: transparent;
     border-radius: 12px;
 }
 .widget {
@@ -74,7 +74,7 @@
 .home-widget {
     margin: 5px 2px 5px 4px;
     padding: 0 8px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .home-widget .icon {
@@ -108,7 +108,7 @@
 .komorebi-workspaces {
     margin: 5px 2px;
     padding: 0 6px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .komorebi-active-layout .label {
@@ -195,7 +195,7 @@
 .active-window-widget {
     margin: 5px 2px;
     padding: 0 8px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .active-window-widget .label {
@@ -309,7 +309,7 @@
     margin: 5px 2px;
     border: 0px solid var(--text);
     border-radius: 10px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     padding: 0 6px;
 }
 .volume-widget .icon {
@@ -347,7 +347,7 @@
 /*MEDIA WIDGET*/
 .media-widget {
     margin: 5px 2px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border: 0px solid var(--surface2);
     border-radius: 10px;
     padding: 0 6px;
@@ -370,7 +370,7 @@
 .notifications-widget {
     margin: 5px 2px;
     padding: 0 8px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .notifications-widget .icon {
@@ -386,7 +386,7 @@
 .memory-widget {
     margin: 5px 2px;
     padding: 0 8px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .cpu-widget .icon,
@@ -405,7 +405,7 @@
 .wallpapers-widget {
     padding: 0 6px;
     margin: 5px 2px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .wallpapers-widget .icon,
@@ -556,7 +556,7 @@
 .power-menu-widget {
     padding: 0 8px;
     margin: 5px 4px 5px 2px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border-radius: 10px;
 }
 .power-menu-widget .label {
@@ -582,7 +582,7 @@
     border: 2px solid var(--subtext0);
 }
 .power-menu-popup .button.hover {
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
     border: 2px solid var(--icon);
 }
 .power-menu-popup .button .label {
@@ -608,7 +608,7 @@
     margin: 5px 2px;
     border: 0px solid var(--surface2);
     border-radius: 10px;
-    background-color: var(--surface2);
+    background-color: rgba(38, 42, 46, 0.4);
 }
 /*GITHUB WIDGET*/
 .github-widget {
